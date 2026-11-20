@@ -1,0 +1,9 @@
+azure-ai-projects>=2.11.0
+azure-identity>=1.19.0
+openai>=1.99.0
+playwright>=1.48.0
+python-dotenv>=1.0.0
+# Tier 2 Browser Use demo needs Python >= 3.11 -> separate venv, see demos/c_ai_assisted/requirements-browseruse.txt
+# walkthrough notebook
+jupyter>=1.0.0
+matplotlib>=3.8.0

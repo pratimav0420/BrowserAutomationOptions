@@ -1,0 +1,51 @@
+{
+  "timestamp": "20261119_210749",
+  "pricing": {
+    "input_per_1m": 1.0,
+    "output_per_1m": 1.0,
+    "placeholder": true
+  },
+  "results": [
+    {
+      "name": "browseruse",
+      "tier": "2 AI-assisted",
+      "approach": "Browser Use agent",
+      "script": "demos/c_ai_assisted/browser_use_agent.py",
+      "success": true,
+      "seconds": 92.33,
+      "llm_calls": 18,
+      "tokens_in": 118576,
+      "tokens_out": 3148,
+      "confirmation_id": "1795140539260",
+      "flight": "9696",
+      "price": "$200.98",
+      "error": null,
+      "http_429_retries": null,
+      "exit_code": 0,
+      "wall_seconds": 100.5,
+      "est_cost_usd": 0.12172
+    },
+    {
+      "name": "demoA",
+      "tier": "4 Computer Use",
+      "approach": "Foundry CUA (screenshots)",
+      "script": "demos/a_cua_foundry/cua_browser.py",
+      "success": true,
+      "seconds": 19.0,
+      "llm_calls": 5,
+      "tokens_in": 25371,
+      "tokens_out": 197,
+      "confirmation_id": "1795140603328",
+      "error": null,
+      "exit_code": 0,
+      "wall_seconds": 37.3,
+      "est_cost_usd": 0.02557
+    }
+  ],
+  "table": [
+    "tier            approach                   ok   task s  wall s  LLM calls  tokens in  tokens out  est.$*  429s  conf. Id     ",
+    "--------------  -------------------------  ---  ------  ------  ---------  ---------  ----------  ------  ----  -------------",
+    "2 AI-assisted   Browser Use agent          yes  92.3    100.5   18         118,576    3,148       0.1217  -     1795140539260",
+    "4 Computer Use  Foundry CUA (screenshots)  yes  19.0    37.3    5          25,371     197         0.0256  -     1795140603328"
+  ]
+}

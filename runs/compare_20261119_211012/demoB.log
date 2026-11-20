@@ -1,0 +1,49 @@
+Task: Start at https://blazedemo.com. Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\browser_20261119_211203
+Agent 'browser-automation-demo' v3 on deployment 'gpt-5.4-mini' + browser_automation tool
+Response resp_04f6766ad0dc27ce006affac80d8b48197ae11671abe48e342 created - the agent service is now driving the browser
+
+-- action 1: create_browser_session  {}
+   LIVE VIEW (sensitive - open it to watch / take control): https://live.playwright.microsoft.com/#lv=1.H4sIAAAAAAACA5VUyZajOBD8m7q5H0h44VAHL6zPEmUMBnSpBwLMbspgtq9vqWredB_mMjcypYzMjAjRP8qkeU9mM4s0mlu5eXUXQ8S50Rl135KjsTFqV0C1O2JNmREwJny6LOQUrK1TIJAaTcSxq8BT86AwRiMf81ivRqN45Ncqdo1G-MWwAfENhm1M52Kfn4_mGIOq5HcsT1lwjWZ02veouEv4KAjEwfXZyYqgcHvkoTXxLusAmLmlkYrj039qSUEKDNyJnNweL2aBckHAzl08e8ZENKMPvECwTgpg2GviXMB3bf1Te4ZYDBpcsHiMtWqIGjT8X7wzNCsKZJHWuCLQHGL_sLBc48NDxnCfFKgp0W7s3mGOIGnZ90xnuQ89zGI8kObyijQ5I7pdUWgvxDcBO6vY_S7wK8gwmlC3YQTNJ2WYAbgx_AOkmjqHXr8Enl3FXKfmAKNa7cmVadX8x3k9DcHMdbxlrI9IZ56Tf7QtFIgcrq8xnx0kosXo8UmZ8VXMiLOHZ4dpwhVySsYBKdCR92Pc5d-9_p7z3_kpm5NpxDi1hxDcXpz30Ltwb9VBocykDkSm8xqfyuXs2CUqUB8Ud4Hn2Mw5Khj3RVzjBXGvtIyfNeWzNreF-4jllgDI48--rB_EbQQknp8jnfcxuJ--vRh45sT1Rs5PTGu14vFNN0VWz3YxJ8q5Kdzxe7d6nRO2G3LoGjuKgE50sY5jTvyMe3rCSyki5yKgBUl8tsBn_RiHluOyd7GHaMnkX834epquC8xQuvS6rnapxZ5Xc3LraBIm5DRVW4VaooRnqPXPZ02W1xG4XvJSdq9e1K0BBb4heU0eP4hKlPxYqxTKn5ZYbKbrfjtk7kmi-_1j2Qqrzd00l8dIxEwuo928GeggOSLt0tUQq4PI7L3y9Vz5quN-u_sU5Wdp9xU-3D-OjzKyNNH5jLzQJOcHVFuz0rNQGVratnDUXaGbbB9YVhoZXuh_0cdNRmYoyONiD-4dHyTsfuzTtezomzHw1S_xmBgvR7-DVyYZofJKpegobpeq613xFevTDki-ttjwukv64qJc9dCKK_VDMT1vDNVtue-Kj_xK6iU23MG9VY94Cu1tXe43ZtSu7m_j41l2bUgTO7nnD_bPCrv-1f1JG_G7HMINBYKwArudtJISmK52NFqvRConsUyjaJcmb13SdayeXU8jEaTpWlrJkgxXUgzgKtpJLAzjCAAKtukWvjGt5vGZ37P-ljx54XtN298Fh9odNgUAAA
+   result (0.0s): browser session created
+
+-- action 2: browser_navigate  {"url": "https://blazedemo.com"}
+   result (13.5s): URL: https://blazedemo.com/ Title: BlazeDemo {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "bro...
+
+-- action 3: browser_snapshot  {}
+   result (0.9s): - generic [active] [ref=e1]:   - generic [ref=e4]:     - link "Travel The World" [ref=e5] [cursor=pointer]:       - /url: index.php     - link "home" [ref=e6...
+
+-- action 4: browser_select_option  {"target": "e16", "values": ["Boston"]}
+   result (1.5s): {"selected":["Boston"]} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "browser_select_option", ...
+
+-- action 5: browser_select_option  {"target": "e18", "values": ["London"]}
+   result (0.6s): {"selected":["London"]} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "browser_select_option", ...
+
+-- action 6: browser_click  {"target": "e20"}
+   result (1.2s): {"clicked":"e20","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "browser_cl...
+
+-- action 7: browser_snapshot  {}
+   result (0.8s): - generic [active] [ref=f1e1]:   - generic [ref=f1e4]:     - link "Travel The World" [ref=f1e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 8: browser_click  {"target": "f1e37"}
+   result (1.6s): {"clicked":"f1e37","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "browser_...
+
+-- action 9: browser_snapshot  {}
+   result (1.1s): - generic [active] [ref=f2e1]:   - generic [ref=f2e4]:     - link "Travel The World" [ref=f2e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 10: browser_fill_form  {"fields": [{"target": "f2e21", "value": "Jane Tester"}, {"target": "f2e25", "value": "1 Demo Street"}, {"target": "f2e29", "value": "Tes...
+   result (1.5s): {"filled":["f2e21","f2e25","f2e29","f2e33","f2e37","f2e45","f2e57"],"count":7} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9...
+
+-- action 11: browser_click  {"target": "f2e62"}
+   result (1.0s): {"clicked":"f2e62","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "fb12ff54-9493-4d23-b844-9adb22c27f73",     "toolName": "browser_...
+
+-- action 12: browser_snapshot  {}
+   result (0.8s): - generic [active] [ref=f3e1]:   - generic [ref=f3e4]:     - link "Travel The World" [ref=f3e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 13: close_browser_session  {}
+   result (0.5s): 
+
+Agent: Confirmation Id: 1795140763707. Flight number: UA954. Price paid: 555 USD.
+
+== completed: 13 browser actions, 32s, tokens in/out 8777/758 ==
+Confirmation Id: 1795140763707. Flight number: UA954. Price paid: 555 USD.

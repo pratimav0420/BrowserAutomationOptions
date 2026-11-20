@@ -1,0 +1,21 @@
+Tier 2 hybrid (Playwright + LLM extract)  start: https://blazedemo.com   trace: .\runs\hybrid_20261119_222401
+Responses API on deployment 'gpt-5.4-mini' (Entra ID auth)
+(node:49440) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+-- step 1 (Playwright): searched Boston -> London
+-- step 2 (LLM extract): which flight is cheapest?
+   LLM[flights] 6.4s, tokens in/out 265/167
+       43  Virgin America     $472.56
+      234  United Airlines    $432.98
+     9696  Aer Lingus         $200.98
+       12  Virgin America     $765.32
+     4346  Lufthansa          $233.98
+   model says cheapest: 9696  (Flight 9696 has the lowest listed price at $200.98.)
+   DOM check: row price $200.98, min on page $200.98 -> VERIFIED
+-- step 3 (Playwright): filled passenger + payment form
+-- step 4 (LLM extract): read the confirmation
+   LLM[confirmation] 1.0s, tokens in/out 422/87
+
+== Done in 18.2s (7.4s in LLM), 2 LLM calls, tokens in/out 687/254 ==
+Confirmation Id: 1795145057276. Flight number: 9696 (Aer Lingus). Price: $200.98. (Site charged 555 USD.)
+RESULT_JSON: {"success": true, "confirmation_id": "1795145057276", "flight": "9696", "airline": "Aer Lingus", "price": "200.98", "site_charged_amount": "555 USD", "status": "PendingCapture", "tier": 2, "seconds": 18.17, "llm_calls": 2, "llm_seconds": 7.41, "tokens_in": 687, "tokens_out": 254, "http_429_retries": 0}

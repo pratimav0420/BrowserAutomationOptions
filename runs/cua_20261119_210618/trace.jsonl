@@ -1,0 +1,37 @@
+{"ts": 1795140409.5023916, "kind": "action", "action": "screenshot", "desc": "screenshot", "url": "https://blazedemo.com/"}
+{"ts": 1795140412.308886, "kind": "action", "action": "click", "desc": "click left @ (164,259)", "url": "https://blazedemo.com/"}
+{"ts": 1795140412.7343588, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140413.1623049, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140413.5896752, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140414.0151777, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140414.4438152, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140414.8677115, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140415.2917285, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140415.7161775, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140416.1434634, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140416.6012444, "kind": "action", "action": "click", "desc": "click left @ (170,358)", "url": "https://blazedemo.com/"}
+{"ts": 1795140417.0274084, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140417.4532783, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140417.8814692, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140418.3086994, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140418.734847, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140419.1786644, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140419.6005614, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795140420.0397766, "kind": "action", "action": "click", "desc": "click left @ (111,403)", "url": "https://blazedemo.com/"}
+{"ts": 1795140422.495522, "kind": "action", "action": "click", "desc": "click left @ (121,264)", "url": "https://blazedemo.com/reserve.php"}
+{"ts": 1795140425.4445693, "kind": "action", "action": "click", "desc": "click left @ (162,372)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140426.2183332, "kind": "action", "action": "type", "desc": "type 'Jane Tester'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140426.6601725, "kind": "action", "action": "click", "desc": "click left @ (170,447)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140427.4948645, "kind": "action", "action": "type", "desc": "type '1 Demo Street'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140427.9194643, "kind": "action", "action": "click", "desc": "click left @ (149,525)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140428.646081, "kind": "action", "action": "type", "desc": "type 'Testville'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140429.0698733, "kind": "action", "action": "click", "desc": "click left @ (139,602)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140429.5860257, "kind": "action", "action": "type", "desc": "type 'WA'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140430.0248246, "kind": "action", "action": "click", "desc": "click left @ (151,677)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140430.6073294, "kind": "action", "action": "type", "desc": "type '98000'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140433.1651704, "kind": "action", "action": "scroll", "desc": "scroll (0,573) @ (1214,739)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140435.8179917, "kind": "action", "action": "click", "desc": "click left @ (153,460)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140436.8918014, "kind": "action", "action": "type", "desc": "type '4111111111111111'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140437.3189096, "kind": "action", "action": "click", "desc": "click left @ (119,684)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140438.1388454, "kind": "action", "action": "type", "desc": "type 'Jane Tester'", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140438.58198, "kind": "action", "action": "click", "desc": "click left @ (109,762)", "url": "https://blazedemo.com/purchase.php"}

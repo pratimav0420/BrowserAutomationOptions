@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error": "AssertionError: confirmation not recognised: {'purchase_succeeded': False, 'confirmation_id': '1795139689178', 'amount': '555 USD', 'status': 'PendingCapture'}",
+  "tier": 2,
+  "seconds": 30.03,
+  "llm_calls": 2,
+  "llm_seconds": 9.37,
+  "tokens_in": 673,
+  "tokens_out": 262,
+  "http_429_retries": 15
+}

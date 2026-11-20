@@ -1,0 +1,8 @@
+{'url': 'https://blazedemo.com/reserve.php',
+ 'title': 'BlazeDemo - reserve',
+ 'w': 1416,
+ 'h': 801,
+ 'sx': 0,
+ 'sy': 0,
+ 'pw': 1416,
+ 'ph': 801}

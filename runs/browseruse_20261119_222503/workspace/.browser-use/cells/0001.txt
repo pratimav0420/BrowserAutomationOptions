@@ -1,0 +1,1 @@
+{'url': 'https://blazedemo.com/', 'title': 'BlazeDemo', 'w': 1416, 'h': 801, 'sx': 0, 'sy': 0, 'pw': 1416, 'ph': 801}

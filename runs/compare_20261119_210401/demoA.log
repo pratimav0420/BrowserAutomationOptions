@@ -1,0 +1,83 @@
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   allow-list: ['blazedemo.com']   trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\cua_20261119_210618
+Agent 'cua-browser-demo' v1 on deployment 'gpt-5.4-mini'
+
+-- step 1: 1 action(s)
+   screenshot
+
+-- step 2: 19 action(s)
+   click left @ (164,259)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   click left @ (170,358)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   click left @ (111,403)
+
+-- step 3: 1 action(s)
+   click left @ (121,264)
+
+-- step 4: 10 action(s)
+   click left @ (162,372)
+   type 'Jane Tester'
+   click left @ (170,447)
+   type '1 Demo Street'
+   click left @ (149,525)
+   type 'Testville'
+   click left @ (139,602)
+   type 'WA'
+   click left @ (151,677)
+   type '98000'
+
+-- step 5: 1 action(s)
+   scroll (0,573) @ (1214,739)
+
+-- step 6: 5 action(s)
+   click left @ (153,460)
+   type '4111111111111111'
+   click left @ (119,684)
+   type 'Jane Tester'
+   click left @ (109,762)
+
+[stderr]
+Traceback (most recent call last):
+  File "C:\Users\prati\Documents\myrepos\browserautomation\demos\a_cua_foundry\cua_browser.py", line 382, in <module>
+    main()
+  File "C:\Users\prati\Documents\myrepos\browserautomation\demos\a_cua_foundry\cua_browser.py", line 378, in main
+    run(a.task, a.start_url, a.max_steps, a.auto_approve, a.headless, a.dry_run, a.mode)
+  File "C:\Users\prati\Documents\myrepos\browserautomation\demos\a_cua_foundry\cua_browser.py", line 334, in run
+    "output": {"type": "computer_screenshot", "image_url": h.screenshot_data_url(), "detail": "original"},
+  File "C:\Users\prati\Documents\myrepos\browserautomation\demos\a_cua_foundry\cua_browser.py", line 189, in screenshot_data_url
+    png = self.page.screenshot(full_page=False)
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\sync_api\_generated.py", line 20272, in screenshot
+    self._sync(
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\_sync_base.py", line 124, in _sync
+    return task.result()
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\page.py", line 1056, in screenshot
+    result = await self._channel.screenshot(
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\channel_owner.py", line 387, in finish
+    raise e from None
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\channel_owner.py", line 352, in finish
+    result = await zone.run_async(lambda: awaitable)
+  File "C:\Users\prati\Documents\myrepos\browserautomation\.venv\lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+playwright._impl._errors.Error: Page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot
+Call log:
+  - taking page screenshot
+  - waiting for fonts to load...
+  - fonts loaded
+

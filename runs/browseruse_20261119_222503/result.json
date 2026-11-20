@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "completed",
+  "confirmation_id": "1795145157354",
+  "flight": "9696",
+  "price": "$200.98",
+  "final_text": "Booked successfully.\n\nRESULT: confirmation_id=1795145157354; flight=9696; price=$200.98",
+  "llm_calls": 12,
+  "steps": 12,
+  "tokens_in": 52223,
+  "tokens_out": 2288,
+  "tokens_cache_read": 41984,
+  "framework_reported_seconds": 49.38,
+  "framework_cost_usd": 0.021124050000000005,
+  "error": null,
+  "tier": 2,
+  "seconds": 67.6
+}

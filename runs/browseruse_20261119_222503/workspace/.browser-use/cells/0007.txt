@@ -1,0 +1,8 @@
+{'url': 'https://blazedemo.com/purchase.php',
+ 'title': 'BlazeDemo Purchase',
+ 'w': 1416,
+ 'h': 801,
+ 'sx': 0,
+ 'sy': 0,
+ 'pw': 1401,
+ 'ph': 1164}

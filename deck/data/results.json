@@ -1,0 +1,42 @@
+{
+  "_note": "From runs/compare_20261119_211012.json (single headless run each, gpt-5.4-mini, BlazeDemo).",
+  "caption": "Single headless run per approach, BlazeDemo, gpt-5.4-mini, 19 Nov 2026. BlazeDemo rate-limits (HTTP 429), so timings vary run to run. Indicative, not a benchmark.",
+  "rows": [
+    {
+      "tier": "1 Playwright script",
+      "seconds": 10.0,
+      "llm_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "tier": "2 Playwright + LLM extract",
+      "seconds": 23.3,
+      "llm_calls": 2,
+      "tokens_in": 687,
+      "tokens_out": 235
+    },
+    {
+      "tier": "2 Browser Use agent",
+      "seconds": 65.9,
+      "llm_calls": 13,
+      "tokens_in": 58088,
+      "tokens_out": 2730
+    },
+    {
+      "tier": "3 Foundry Browser Automation",
+      "seconds": 32.0,
+      "actions": 13,
+      "llm_calls": 13,
+      "tokens_in": 8777,
+      "tokens_out": 758
+    },
+    {
+      "tier": "4 Foundry Computer Use",
+      "seconds": 43.0,
+      "llm_calls": 6,
+      "tokens_in": 42567,
+      "tokens_out": 656
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[('combobox', '', 4),
+ ('combobox', '', 5),
+ ('button', 'Find Flights', 34),
+ ('StaticText', 'Find Flights', 35),
+ ('InlineTextBox', 'Find Flights', None)]

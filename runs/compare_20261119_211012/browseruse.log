@@ -1,0 +1,23 @@
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\browseruse_20261119_211055
+Browser Use agent, model: Foundry deployment 'gpt-5.4-mini' (Entra ID auth)
+
+== Done in 13 steps, 66s, tokens in/out 58088/2730 ==
+RESULT: confirmation_id=1795140703595; flight=9696; price=$200.98
+RESULT_JSON: {"success": true, "status": "completed", "confirmation_id": "1795140703595", "flight": "9696", "price": "$200.98", "final_text": "RESULT: confirmation_id=1795140703595; flight=9696; price=$200.98", "llm_calls": 13, "steps": 13, "tokens_in": 58088, "tokens_out": 2730, "tokens_cache_read": 50176, "framework_reported_seconds": 56.89, "framework_cost_usd": 0.0219822, "error": null, "tier": 2, "seconds": 65.86}
+
+[stderr]
+INFO     [browser_use.agent.service] Task: Start at https://blazedemo.com. Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, ca (workspace C:\Users\prati\Documents\myrepos\browserautomation\runs\browseruse_20261119_211055\workspace)
+INFO     [browser_use.agent.loop] step 1: from browser_harness import *
+INFO     [browser_use.agent.loop] step 2: nodes = cdp('Accessibility.getFullAXTree')['nodes']
+INFO     [browser_use.agent.loop] step 3: js("return Array.from(document.querySelectorAll('select')).map(s=>({id:s.id,name:s.name,value:s.value,options:Array.from
+INFO     [browser_use.agent.loop] step 4: js("(()=>{const sels=document.querySelectorAll('select'); sels[0].value='Boston'; sels[0].dispatchEvent(new Event('input
+INFO     [browser_use.agent.loop] step 5: js("return Array.from(document.querySelectorAll('table tbody tr')).map(tr=>Array.from(tr.cells).map(td=>td.innerText.tri
+INFO     [browser_use.agent.loop] step 6: js("return Array.from(document.querySelectorAll('input,button')).map(el=>({tag:el.tagName,type:el.type||'',value:el.valu
+INFO     [browser_use.agent.loop] step 7: js("(()=>{const rows=Array.from(document.querySelectorAll('table tbody tr')); const row=rows.find(tr=>tr.innerText.inclu -> RuntimeError: JavaScript evaluation failed at line 0, column 120: SyntaxError: Invalid or unexpected token; expression: (()=>{const rows=Array.from(document.querySelectorAll('table tbody tr')); const 
+INFO     [browser_use.agent.loop] step 8: js("(()=>{const row=Array.from(document.querySelectorAll('table tbody tr')).find(tr=>tr.querySelector('input[name=flight
+INFO     [browser_use.agent.loop] step 9: js("return Array.from(document.querySelectorAll('input,select')).map(el=>({tag:el.tagName,type:el.type||'',name:el.name|
+INFO     [browser_use.agent.loop] step 10: js("(()=>{const set=(id,val)=>{const e=document.getElementById(id); e.value=val; e.dispatchEvent(new Event('input',{bubb
+INFO     [browser_use.agent.loop] step 11: # Extract relevant confirmation data from page
+INFO     [browser_use.agent.loop] step 12: js("return Array.from(document.querySelectorAll('table tr')).map(tr=>Array.from(tr.cells).map(td=>td.innerText.trim()))"
+INFO     [browser_use.agent.service] completed in 13 steps, 57s

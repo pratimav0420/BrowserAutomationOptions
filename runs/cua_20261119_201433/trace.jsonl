@@ -1,0 +1,12 @@
+{"ts": 1795137307.5107265, "kind": "action", "action": "screenshot", "desc": "screenshot", "url": "https://blazedemo.com/"}
+{"ts": 1795137310.5814035, "kind": "action", "action": "click", "desc": "click left @ (161,256)", "url": "https://blazedemo.com/"}
+{"ts": 1795137311.0233252, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795137311.444859, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795137311.8694978, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795137312.309326, "kind": "action", "action": "keypress", "desc": "keypress Enter", "url": "https://blazedemo.com/"}
+{"ts": 1795137312.7818406, "kind": "action", "action": "click", "desc": "click left @ (155,355)", "url": "https://blazedemo.com/"}
+{"ts": 1795137313.219712, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795137313.645172, "kind": "action", "action": "keypress", "desc": "keypress ArrowDown", "url": "https://blazedemo.com/"}
+{"ts": 1795137314.0701811, "kind": "action", "action": "keypress", "desc": "keypress Enter", "url": "https://blazedemo.com/"}
+{"ts": 1795137314.5057247, "kind": "action", "action": "click", "desc": "click left @ (104,408)", "url": "https://blazedemo.com/"}
+{"ts": 1795137317.9308214, "kind": "action", "action": "click", "desc": "click left @ (110,265)", "url": "https://blazedemo.com/reserve.php"}

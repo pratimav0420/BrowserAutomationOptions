@@ -1,0 +1,7 @@
+{"ts": 1795140594.3099294, "kind": "action", "action": "screenshot", "desc": "screenshot", "url": "https://blazedemo.com/"}
+{"ts": 1795140597.4300866, "kind": "action", "action": "click", "desc": "click left @ (104,408)", "url": "https://blazedemo.com/"}
+{"ts": 1795140599.5536401, "kind": "action", "action": "click", "desc": "click left @ (118,179)", "url": "https://blazedemo.com/reserve.php"}
+{"ts": 1795140601.519687, "kind": "action", "action": "scroll", "desc": "scroll (0,562) @ (1203,719)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140603.7648654, "kind": "action", "action": "scroll", "desc": "scroll (0,474) @ (1210,744)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140604.2266002, "kind": "action", "action": "click", "desc": "click left @ (124,765)", "url": "https://blazedemo.com/purchase.php"}
+{"ts": 1795140606.065703, "kind": "final", "text": "Purchase completed. Confirmation ID: 1795140603328. Status: PendingCapture. Amount: 555 USD.", "steps": 5, "tokens_in": 25371, "tokens_out": 197}

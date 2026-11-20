@@ -1,0 +1,40 @@
+[{'i': 0,
+  'text': '\t43\tVirgin America\t1:43 AM\t9:45 PM\t$472.56',
+  'html': '<tr>\n'
+          '            <form name="VA43" method="post" action="purchase.php"></form>\n'
+          '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+          '                <td>43</td>\n'
+          '                <td>Virgin America</td>\n'
+          '       '},
+ {'i': 1,
+  'text': '\t234\tUnited Airlines\t7:43 AM\t10:45 PM\t$432.98',
+  'html': '<tr>\n'
+          '            <form name="UA234" method="post" action="purchase.php"></form>\n'
+          '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+          '                <td>234</td>\n'
+          '                <td>United Airlines</td>\n'
+          '    '},
+ {'i': 2,
+  'text': '\t9696\tAer Lingus\t5:27 AM\t8:22 PM\t$200.98',
+  'html': '<tr>\n'
+          '            <form name="AL969" method="post" action="purchase.php"></form>\n'
+          '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+          '                <td>9696</td>\n'
+          '                <td>Aer Lingus</td>\n'
+          '        '},
+ {'i': 3,
+  'text': '\t12\tVirgin America\t11:23 AM\t1:45 PM\t$765.32',
+  'html': '<tr>\n'
+          '            <form name="VA12" method="post" action="purchase.php"></form>\n'
+          '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+          '                <td>12</td>\n'
+          '                <td>Virgin America</td>\n'
+          '       '},
+ {'i': 4,
+  'text': '\t4346\tLufthansa\t1:45 AM\t8:34 PM\t$233.98',
+  'html': '<tr>\n'
+          '            <form name="L4346" method="post" action="purchase.php"></form>\n'
+          '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+          '                <td>4346</td>\n'
+          '                <td>Lufthansa</td>\n'
+          '         '}]

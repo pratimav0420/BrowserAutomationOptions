@@ -1,0 +1,8 @@
+[['', ''],
+ ['Id', '1795140703595'],
+ ['Status', 'PendingCapture'],
+ ['Amount', '555 USD'],
+ ['Card Number', 'xxxxxxxxxxxx1111'],
+ ['Expiration', '11 /2018'],
+ ['Auth Code', '888888'],
+ ['Date', 'Fri, 20 Nov 2026 02:11:43 +0000']]

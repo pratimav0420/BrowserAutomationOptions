@@ -1,0 +1,37 @@
+[{'i': 0,
+  'btnName': 'Choose This Flight',
+  'btnType': 'submit',
+  'formHtml': '\n'
+              '            <form name="VA43" method="post" action="purchase.php"></form>\n'
+              '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+              '                <td>43</td>\n'
+              ' '},
+ {'i': 1,
+  'btnName': 'Choose This Flight',
+  'btnType': 'submit',
+  'formHtml': '\n'
+              '            <form name="UA234" method="post" action="purchase.php"></form>\n'
+              '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+              '                <td>234</td>'},
+ {'i': 2,
+  'btnName': 'Choose This Flight',
+  'btnType': 'submit',
+  'formHtml': '\n'
+              '            <form name="AL969" method="post" action="purchase.php"></form>\n'
+              '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+              '                <td>9696</td'},
+ {'i': 3,
+  'btnName': 'Choose This Flight',
+  'btnType': 'submit',
+  'formHtml': '\n'
+              '            <form name="VA12" method="post" action="purchase.php"></form>\n'
+              '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+              '                <td>12</td>\n'
+              ' '},
+ {'i': 4,
+  'btnName': 'Choose This Flight',
+  'btnType': 'submit',
+  'formHtml': '\n'
+              '            <form name="L4346" method="post" action="purchase.php"></form>\n'
+              '                <td><input type="submit" class="btn btn-small" value="Choose This Flight"></td>\n'
+              '                <td>4346</td'}]

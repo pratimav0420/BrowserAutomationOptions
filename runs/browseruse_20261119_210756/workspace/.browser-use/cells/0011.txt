@@ -1,0 +1,3 @@
+[{'text': 'Visa', 'value': 'visa', 'selected': True},
+ {'text': 'American Express', 'value': 'amex', 'selected': False},
+ {'text': "Diner's Club", 'value': 'dinersclub', 'selected': False}]

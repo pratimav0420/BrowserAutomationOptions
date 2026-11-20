@@ -1,0 +1,59 @@
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   allow-list: ['blazedemo.com']   trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\cua_20261119_211248
+Agent 'cua-browser-demo' v1 on deployment 'gpt-5.4-mini'
+
+-- step 1: 1 action(s)
+   screenshot
+
+-- step 2: 19 action(s)
+   click left @ (150,257)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress Enter
+   click left @ (158,356)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress Enter
+   click left @ (110,406)
+
+-- step 3: 1 action(s)
+   click left @ (126,277)
+
+-- step 4: 10 action(s)
+   click left @ (174,373)
+   type 'Jane Tester'
+   click left @ (171,452)
+   type '1 Demo Street'
+   click left @ (157,527)
+   type 'Testville'
+   click left @ (174,601)
+   type 'WA'
+   click left @ (151,674)
+   type '98000'
+
+-- step 5: 7 action(s)
+   scroll (0,582) @ (1188,677)
+   click left @ (153,683)
+   type '4111111111111111'
+   scroll (0,506) @ (1214,683)
+   click left @ (174,642)
+   type 'Jane Tester'
+   click left @ (136,666)
+
+-- step 6: 3 action(s)
+   click left @ (194,458)
+   type '4111111111111111'
+   click left @ (125,767)
+
+== Done in 6 steps, 43s, tokens in/out 42567/656 ==
+Purchase complete. Confirmation Id: 1795140827988. Flight number: UA954. Price paid: 555 USD.

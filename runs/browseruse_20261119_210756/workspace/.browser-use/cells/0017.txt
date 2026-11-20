@@ -1,0 +1,35 @@
+[{'tag': 'H1', 'text': 'Thank you for your purchase today!'},
+ {'tag': 'TABLE',
+  'text': 'Id\t1795140539260\n'
+          'Status\tPendingCapture\n'
+          'Amount\t555 USD\n'
+          'Card Number\txxxxxxxxxxxx1111\n'
+          'Expiration\t11 /2018\n'
+          'Auth Code\t888888\n'
+          'Date\tFri, 20 Nov 2026 02:08:59 +0000'},
+ {'tag': 'TH', 'text': ''},
+ {'tag': 'TH', 'text': ''},
+ {'tag': 'TD', 'text': 'Id'},
+ {'tag': 'TD', 'text': '1795140539260'},
+ {'tag': 'TD', 'text': 'Status'},
+ {'tag': 'TD', 'text': 'PendingCapture'},
+ {'tag': 'TD', 'text': 'Amount'},
+ {'tag': 'TD', 'text': '555 USD'},
+ {'tag': 'TD', 'text': 'Card Number'},
+ {'tag': 'TD', 'text': 'xxxxxxxxxxxx1111'},
+ {'tag': 'TD', 'text': 'Expiration'},
+ {'tag': 'TD', 'text': '11 /2018'},
+ {'tag': 'TD', 'text': 'Auth Code'},
+ {'tag': 'TD', 'text': '888888'},
+ {'tag': 'TD', 'text': 'Date'},
+ {'tag': 'TD', 'text': 'Fri, 20 Nov 2026 02:08:59 +0000'},
+ {'tag': 'PRE',
+  'text': '{\n'
+          '    "id": "1795140539260",\n'
+          '    "status": "PendingCapture",\n'
+          '    "amount": "555",\n'
+          '    "currency": "USD",\n'
+          '    "authCode": "888888",\n'
+          '    "payment": {\n'
+          '        "cardNumber": "xxxxxxxxxxxx1111",\n'
+          '        "c'}]

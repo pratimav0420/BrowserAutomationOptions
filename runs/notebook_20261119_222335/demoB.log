@@ -1,0 +1,49 @@
+Task: Start at https://blazedemo.com. Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Trace: .\runs\browser_20261119_222612
+Agent 'browser-automation-demo' v3 on deployment 'gpt-5.4-mini' + browser_automation tool
+Response resp_0b377abc873edf8c006affbde3c5088194b618793e739b53a9 created - the agent service is now driving the browser
+
+-- action 1: create_browser_session  {}
+   LIVE VIEW (sensitive - open it to watch / take control): <live-view-url: redacted>
+   result (0.8s): browser session created
+
+-- action 2: browser_navigate  {"url": "https://blazedemo.com"}
+   result (4.2s): URL: https://blazedemo.com/ Title: BlazeDemo {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "bro...
+
+-- action 3: browser_snapshot  {}
+   result (0.9s): - generic [active] [ref=e1]:   - generic [ref=e4]:     - link "Travel The World" [ref=e5] [cursor=pointer]:       - /url: index.php     - link "home" [ref=e6...
+
+-- action 4: browser_select_option  {"target": "e16", "values": ["Boston"]}
+   result (1.0s): {"selected":["Boston"]} {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "browser_select_option", ...
+
+-- action 5: browser_select_option  {"target": "e18", "values": ["London"]}
+   result (0.8s): {"selected":["London"]} {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "browser_select_option", ...
+
+-- action 6: browser_click  {"target": "e20"}
+   result (1.5s): {"clicked":"e20","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "browser_cl...
+
+-- action 7: browser_snapshot  {}
+   result (0.9s): - generic [active] [ref=f1e1]:   - generic [ref=f1e4]:     - link "Travel The World" [ref=f1e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 8: browser_click  {"target": "f1e37"}
+   result (1.5s): {"clicked":"f1e37","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "browser_...
+
+-- action 9: browser_snapshot  {}
+   result (1.2s): - generic [active] [ref=f2e1]:   - generic [ref=f2e4]:     - link "Travel The World" [ref=f2e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 10: browser_fill_form  {"fields": [{"target": "f2e21", "value": "Jane Tester"}, {"target": "f2e25", "value": "1 Demo Street"}, {"target": "f2e29", "value": "Tes...
+   result (1.2s): {"filled":["f2e21","f2e25","f2e29","f2e33","f2e37","f2e45","f2e57"],"count":7} {   "structuredResponse": {     "browserSessionId": "4480c245-cc54-4e08-be85-b...
+
+-- action 11: browser_click  {"target": "f2e62"}
+   result (1.0s): {"clicked":"f2e62","doubleClick":false} {   "structuredResponse": {     "browserSessionId": "<guid>",     "toolName": "browser_...
+
+-- action 12: browser_snapshot  {}
+   result (0.9s): - generic [active] [ref=f3e1]:   - generic [ref=f3e4]:     - link "Travel The World" [ref=f3e5] [cursor=pointer]:       - /url: index.php     - link "home" [...
+
+-- action 13: close_browser_session  {}
+   result (0.8s): 
+
+Agent: Purchase complete. Confirmation ID: 1795145204376. Flight number: UA954. Price paid: 555 USD.
+
+== completed: 13 browser actions, 22s, tokens in/out 8755/749 ==
+Purchase complete. Confirmation ID: 1795145204376. Flight number: UA954. Price paid: 555 USD.

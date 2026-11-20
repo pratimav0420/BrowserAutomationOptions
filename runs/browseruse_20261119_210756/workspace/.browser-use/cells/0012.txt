@@ -1,0 +1,8 @@
+{'url': 'https://blazedemo.com/confirmation.php',
+ 'title': 'BlazeDemo Confirmation',
+ 'w': 1418,
+ 'h': 802,
+ 'sx': 0,
+ 'sy': 0,
+ 'pw': 1407,
+ 'ph': 1269}

@@ -1,0 +1,44 @@
+[('RootWebArea', 'BlazeDemo Confirmation', 295),
+ ('StaticText',
+  '{\n'
+  '    "id": "1795140539260",\n'
+  '    "status": "PendingCapture",\n'
+  '    "amount": "555",\n'
+  '    "currency": "USD",\n'
+  '    "authCode": "888888",\n'
+  '    "payment": {\n'
+  '        "cardNumber": "xxxxxxxxxxxx1111",\n'
+  '        "cardExpirationMonth": "11",\n'
+  '        "cardExpirationYear": "2018"\n'
+  '    },\n'
+  '    "_links": {\n'
+  '        "self": {\n'
+  '            "href": '
+  '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140539260",\n'
+  '            "method": "GET"\n'
+  '        },\n'
+  '        "capture": [\n'
+  '            {\n'
+  '                "href": '
+  '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140539260\\/captures",\n'
+  '                "method": "POST"\n'
+  '            }\n'
+  '        ],\n'
+  '        "reversal": [\n'
+  '            {\n'
+  '                "href": '
+  '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140539260\\/reversals",\n'
+  '                "method": "POST"\n'
+  '            }\n'
+  '        ]\n'
+  '    }\n'
+  '}\n',
+  349),
+ ('cell', 'Id', 315),
+ ('cell', 'Amount', 325),
+ ('InlineTextBox', '"id": "1795140539260",', None),
+ ('InlineTextBox', '"amount": "555",', None),
+ ('StaticText', 'Id', 316),
+ ('StaticText', 'Amount', 326),
+ ('InlineTextBox', 'Id', None),
+ ('InlineTextBox', 'Amount', None)]

@@ -1,0 +1,22 @@
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   trace: .\runs\browseruse_20261119_222503
+Browser Use agent, model: Foundry deployment 'gpt-5.4-mini' (Entra ID auth)
+INFO     [browser_use.agent.service] Task: Start at https://blazedemo.com. Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, ca (workspace .\runs\browseruse_20261119_222503\workspace)
+INFO     [browser_use.agent.loop] step 1: new_tab('https://blazedemo.com')
+INFO     [browser_use.agent.loop] step 2: nodes = cdp('Accessibility.getFullAXTree')['nodes']
+INFO     [browser_use.agent.loop] step 3: js('''
+INFO     [browser_use.agent.loop] step 4: js('''
+INFO     [browser_use.agent.loop] step 5: js('''
+INFO     [browser_use.agent.loop] step 6: js('''
+INFO     [browser_use.agent.loop] step 7: js('''
+INFO     [browser_use.agent.loop] step 8: js('''
+INFO     [browser_use.agent.loop] step 9: js('''
+INFO     [browser_use.agent.loop] step 10: js('''
+INFO     [browser_use.agent.loop] step 11: js('''
+INFO     [browser_use.agent.service] completed in 12 steps, 49s
+
+== Done in 12 steps, 68s, tokens in/out 52223/2288 ==
+Booked successfully.
+
+RESULT: confirmation_id=1795145157354; flight=9696; price=$200.98
+RESULT_JSON: {"success": true, "status": "completed", "confirmation_id": "1795145157354", "flight": "9696", "price": "$200.98", "final_text": "Booked successfully.\n\nRESULT: confirmation_id=1795145157354; flight=9696; price=$200.98", "llm_calls": 12, "steps": 12, "tokens_in": 52223, "tokens_out": 2288, "tokens_cache_read": 41984, "framework_reported_seconds": 49.38, "framework_cost_usd": 0.021124050000000005, "error": null, "tier": 2, "seconds": 67.6}

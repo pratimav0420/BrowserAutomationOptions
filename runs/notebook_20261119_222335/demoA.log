@@ -1,0 +1,58 @@
+(node:10544) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   allow-list: ['blazedemo.com']   trace: .\runs\cua_20261119_222648
+Agent 'cua-browser-demo' v1 on deployment 'gpt-5.4-mini'
+
+-- step 1: 1 action(s)
+   screenshot
+
+-- step 2: 22 action(s)
+   click left @ (170,256)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress Enter
+   click left @ (170,359)
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress ArrowDown
+   keypress Enter
+   click left @ (114,406)
+
+-- step 3: 1 action(s)
+   click left @ (102,309)
+
+-- step 4: 11 action(s)
+   click left @ (166,374)
+   type 'Jane Tester'
+   click left @ (160,450)
+   type '1 Demo Street'
+   click left @ (159,523)
+   type 'Testville'
+   click left @ (154,598)
+   type 'WA'
+   click left @ (160,678)
+   type '98000'
+   scroll (0,527) @ (1186,719)
+
+-- step 5: 5 action(s)
+   click left @ (183,463)
+   type '4111111111111111'
+   click left @ (157,687)
+   type 'Jane Tester'
+   click left @ (106,768)
+
+== Done in 5 steps, 35s, tokens in/out 32562/606 ==
+Confirmation Id: 1795145248599. Flight number: UA954. Price paid: 555 USD.

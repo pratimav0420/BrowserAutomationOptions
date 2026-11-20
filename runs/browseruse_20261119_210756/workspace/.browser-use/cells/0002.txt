@@ -1,0 +1,11 @@
+[('heading', 'Welcome to the Simple Travel Agency!', 15),
+ ('heading', 'Choose your departure city:', 25),
+ ('StaticText', 'Welcome to the Simple Travel Agency!', 16),
+ ('StaticText', 'Choose your departure city:', 26),
+ ('heading', 'Choose your destination city:', 29),
+ ('InlineTextBox', 'Welcome to the Simple Travel Agency!', None),
+ ('InlineTextBox', 'Choose your departure city:', None),
+ ('StaticText', 'Choose your destination city:', 30),
+ ('option', 'Boston', 76),
+ ('InlineTextBox', 'Choose your destination city:', None),
+ ('option', 'London', 103)]

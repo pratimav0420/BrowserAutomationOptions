@@ -1,0 +1,30 @@
+Task: Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, card number '4111111111111111', name on card 'Jane Tester'. Complete the purchase and then tell me the confirmation Id, the flight number and the price you paid.
+Start: https://blazedemo.com   trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\browseruse_20261119_210756
+Browser Use agent, model: Foundry deployment 'gpt-5.4-mini' (Entra ID auth)
+
+== Done in 18 steps, 92s, tokens in/out 118576/3148 ==
+The purchase is complete. The confirmation page shows confirmation ID **1795140539260**. I selected flight **9696** (Aer Lingus), which was the cheapest option at **$200.98**.
+
+RESULT: confirmation_id=1795140539260; flight=9696; price=$200.98
+RESULT_JSON: {"success": true, "status": "completed", "confirmation_id": "1795140539260", "flight": "9696", "price": "$200.98", "final_text": "The purchase is complete. The confirmation page shows confirmation ID **1795140539260**. I selected flight **9696** (Aer Lingus), which was the cheapest option at **$200.98**.\n\nRESULT: confirmation_id=1795140539260; flight=9696; price=$200.98", "llm_calls": 18, "steps": 18, "tokens_in": 118576, "tokens_out": 3148, "tokens_cache_read": 105472, "framework_reported_seconds": 82.47, "framework_cost_usd": 0.0319044, "error": null, "tier": 2, "seconds": 92.33}
+
+[stderr]
+INFO     [browser_use.agent.service] Task: Start at https://blazedemo.com. Book the cheapest flight from Boston to London. Use passenger name 'Jane Tester', address '1 Demo Street', city 'Testville', state 'WA', zip '98000', card type Visa, ca (workspace C:\Users\prati\Documents\myrepos\browserautomation\runs\browseruse_20261119_210756\workspace)
+INFO     [browser_use.agent.loop] step 1: # let's open blazedemo and inspect initial state
+INFO     [browser_use.agent.loop] step 2: nodes = cdp('Accessibility.getFullAXTree')['nodes']
+INFO     [browser_use.agent.loop] step 3: js("return Array.from(document.querySelectorAll('select')).map(s => ({name:s.name, id:s.id, value:s.value, options:Array
+INFO     [browser_use.agent.loop] step 4: js("const from=document.querySelector('select[name=fromPort]'); const to=document.querySelector('select[name=toPort]'); 
+INFO     [browser_use.agent.loop] step 5: js("return Array.from(document.querySelectorAll('table tbody tr')).map((tr,i)=>{ const tds=Array.from(tr.querySelectorAl
+INFO     [browser_use.agent.loop] step 6: js("return Array.from(document.querySelectorAll('input,button,a')).map(el=>({tag:el.tagName, type:el.type||'', name:el.n
+INFO     [browser_use.agent.loop] step 7: js("return Array.from(document.querySelectorAll('form')).map((f,i)=>({i, action:f.action, method:f.method, text:f.innerT
+INFO     [browser_use.agent.loop] step 8: js("return Array.from(document.querySelectorAll('input[type=submit]')).map((i,idx)=>({idx,formName:i.form && i.form.name
+INFO     [browser_use.agent.loop] step 9: js("document.querySelectorAll('input[type=submit]')[2].click(); return location.href")
+INFO     [browser_use.agent.loop] step 10: js("return Array.from(document.querySelectorAll('input,select')).map((el,i)=>({i, tag:el.tagName, type:el.type||'', name
+INFO     [browser_use.agent.loop] step 11: js("return Array.from(document.querySelector('#cardType').options).map(o=>({text:o.text,value:o.value,selected:o.selecte
+INFO     [browser_use.agent.loop] step 12: js("const setVal=(id,val)=>{const e=document.getElementById(id); e.value=val; e.dispatchEvent(new Event('input',{bubbles
+INFO     [browser_use.agent.loop] step 13: # get page text and likely confirmation id
+INFO     [browser_use.agent.loop] step 14: js("return document.body.innerText.includes('Flight') ? document.body.innerText.match(/Flight[\s\S]{0,200}/)[0] : 'no fl
+INFO     [browser_use.agent.loop] step 15: nodes = cdp('Accessibility.getFullAXTree')['nodes']
+INFO     [browser_use.agent.loop] step 16: html = js('return document.documentElement.outerHTML')
+INFO     [browser_use.agent.loop] step 17: # print a compact summary of top-level text nodes and elements on confirmation page
+INFO     [browser_use.agent.service] completed in 18 steps, 82s

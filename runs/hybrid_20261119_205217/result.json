@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error": "AssertionError: model's cheapest flight failed DOM verification",
+  "tier": 2,
+  "seconds": 29.19,
+  "llm_calls": 1,
+  "llm_seconds": 8.71,
+  "tokens_in": 265,
+  "tokens_out": 151,
+  "http_429_retries": 11
+}

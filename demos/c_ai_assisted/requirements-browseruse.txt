@@ -1,0 +1,8 @@
+# Separate venv for Browser Use (browser-use >= 1.0 requires Python >= 3.11; main .venv is 3.10):
+#   python3.12 -m venv .venv-browseruse
+#   .venv-browseruse/Scripts/python -m pip install -r demos/c_ai_assisted/requirements-browseruse.txt
+browser-use>=1.0.6
+pydantic-ai-slim[openai]>=2.66.0
+openai>=3.56.0
+azure-identity>=1.27.0
+python-dotenv>=1.0.0

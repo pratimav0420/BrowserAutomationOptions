@@ -1,0 +1,52 @@
+{
+  "timestamp": "20261119_210256",
+  "pricing": {
+    "input_per_1m": 1.0,
+    "output_per_1m": 1.0,
+    "placeholder": true
+  },
+  "results": [
+    {
+      "name": "tier1",
+      "tier": "1 Deterministic",
+      "approach": "Playwright (selectors)",
+      "script": "demos/tier1_playwright/book_flight.py",
+      "success": true,
+      "seconds": 16.98,
+      "llm_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "confirmation_id": "1795140192165",
+      "flight": "9696",
+      "price": "200.98",
+      "error": null,
+      "exit_code": 0,
+      "wall_seconds": 18.8,
+      "est_cost_usd": 0.0
+    },
+    {
+      "name": "hybrid",
+      "tier": "2 AI-assisted",
+      "approach": "Playwright + LLM extract",
+      "script": "demos/c_ai_assisted/hybrid_extract.py",
+      "success": true,
+      "seconds": 35.18,
+      "llm_calls": 2,
+      "tokens_in": 687,
+      "tokens_out": 216,
+      "confirmation_id": "1795140227274",
+      "flight": "9696",
+      "price": "200.98",
+      "error": null,
+      "exit_code": 0,
+      "wall_seconds": 37.8,
+      "est_cost_usd": 0.0009
+    }
+  ],
+  "table": [
+    "tier             approach                  ok   task s  wall s  LLM calls  tokens in  tokens out  est.$*  conf. Id     ",
+    "---------------  ------------------------  ---  ------  ------  ---------  ---------  ----------  ------  -------------",
+    "1 Deterministic  Playwright (selectors)    yes  17.0    18.8    0          0          0           0.0000  1795140192165",
+    "2 AI-assisted    Playwright + LLM extract  yes  35.2    37.8    2          687        216         0.0009  1795140227274"
+  ]
+}

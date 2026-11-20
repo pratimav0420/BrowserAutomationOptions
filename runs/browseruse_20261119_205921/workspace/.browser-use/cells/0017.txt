@@ -1,0 +1,57 @@
+{'text': 'Travel The World\n'
+         'home\n'
+         'Thank you for your purchase today!\n'
+         '\xa0\t\xa0\n'
+         'Id\t1795140048397\n'
+         'Status\tPendingCapture\n'
+         'Amount\t555 USD\n'
+         'Card Number\txxxxxxxxxxxx1111\n'
+         'Expiration\t11 /2018\n'
+         'Auth Code\t888888\n'
+         'Date\tFri, 20 Nov 2026 02:00:48 +0000\n'
+         '\n'
+         '\n'
+         '{\n'
+         '    "id": "1795140048397",\n'
+         '    "status": "PendingCapture",\n'
+         '    "amount": "555",\n'
+         '    "currency": "USD",\n'
+         '    "authCode": "888888",\n'
+         '    "payment": {\n'
+         '        "cardNumber": "xxxxxxxxxxxx1111",\n'
+         '        "cardExpirationMonth": "11",\n'
+         '        "cardExpirationYear": "2018"\n'
+         '    },\n'
+         '    "_links": {\n'
+         '        "self": {\n'
+         '            "href": '
+         '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140048397",\n'
+         '            "method": "GET"\n'
+         '        },\n'
+         '        "capture": [\n'
+         '            {\n'
+         '                "href": '
+         '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140048397\\/captures",\n'
+         '                "method": "POST"\n'
+         '            }\n'
+         '        ],\n'
+         '        "reversal": [\n'
+         '            {\n'
+         '                "href": '
+         '"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1795140048397\\/reversals",\n'
+         '                "method": "POST"\n'
+         '            }\n'
+         '        ]\n'
+         '    }\n'
+         '}\n'
+         '\n'
+         '\n',
+ 'tables': [{'i': 0,
+             'rows': [['', ''],
+                      ['Id', '1795140048397'],
+                      ['Status', 'PendingCapture'],
+                      ['Amount', '555 USD'],
+                      ['Card Number', 'xxxxxxxxxxxx1111'],
+                      ['Expiration', '11 /2018'],
+                      ['Auth Code', '888888'],
+                      ['Date', 'Fri, 20 Nov 2026 02:00:48 +0000']]}]}

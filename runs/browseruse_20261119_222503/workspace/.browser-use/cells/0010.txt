@@ -1,0 +1,46 @@
+Travel The World
+home
+Thank you for your purchase today!
+ 	 
+Id	1795145157354
+Status	PendingCapture
+Amount	555 USD
+Card Number	xxxxxxxxxxxx1111
+Expiration	11 /2018
+Auth Code	888888
+Date	Fri, 20 Nov 2026 03:25:57 +0000
+
+
+{
+    "id": "1795145157354",
+    "status": "PendingCapture",
+    "amount": "555",
+    "currency": "USD",
+    "authCode": "888888",
+    "payment": {
+        "cardNumber": "xxxxxxxxxxxx1111",
+        "cardExpirationMonth": "11",
+        "cardExpirationYear": "2018"
+    },
+    "_links": {
+        "self": {
+            "href": "https=>\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1795145157354",
+            "method": "GET"
+        },
+        "capture": [
+            {
+                "href": "https=>\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1795145157354\/captures",
+                "method": "POST"
+            }
+        ],
+        "reversal": [
+            {
+                "href": "https=>\/\/sandbox.api.visa.com\/cybersource\/payments\/v1\/authorizations\/1795145157354\/reversals",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+
+

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "status": "completed",
+  "confirmation_id": "1795140539260",
+  "flight": "9696",
+  "price": "$200.98",
+  "final_text": "The purchase is complete. The confirmation page shows confirmation ID **1795140539260**. I selected flight **9696** (Aer Lingus), which was the cheapest option at **$200.98**.\n\nRESULT: confirmation_id=1795140539260; flight=9696; price=$200.98",
+  "llm_calls": 18,
+  "steps": 18,
+  "tokens_in": 118576,
+  "tokens_out": 3148,
+  "tokens_cache_read": 105472,
+  "framework_reported_seconds": 82.47,
+  "framework_cost_usd": 0.0319044,
+  "error": null,
+  "tier": 2,
+  "seconds": 92.33
+}

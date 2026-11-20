@@ -1,0 +1,11 @@
+{
+  "success": false,
+  "error": "TimeoutError: Page.goto: Timeout 15000ms exceeded.",
+  "tier": 2,
+  "seconds": 28.64,
+  "llm_calls": 0,
+  "llm_seconds": 0.0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "http_429_retries": 9
+}

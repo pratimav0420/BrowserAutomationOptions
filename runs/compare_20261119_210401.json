@@ -1,0 +1,103 @@
+{
+  "timestamp": "20261119_210401",
+  "pricing": {
+    "input_per_1m": 1.0,
+    "output_per_1m": 1.0,
+    "placeholder": true
+  },
+  "results": [
+    {
+      "name": "tier1",
+      "tier": "1 Deterministic",
+      "approach": "Playwright (selectors)",
+      "script": "demos/tier1_playwright/book_flight.py",
+      "success": true,
+      "seconds": 18.07,
+      "llm_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "confirmation_id": "1795140254253",
+      "flight": "9696",
+      "price": "200.98",
+      "error": null,
+      "http_429_retries": 0,
+      "exit_code": 0,
+      "wall_seconds": 19.6,
+      "est_cost_usd": 0.0
+    },
+    {
+      "name": "hybrid",
+      "tier": "2 AI-assisted",
+      "approach": "Playwright + LLM extract",
+      "script": "demos/c_ai_assisted/hybrid_extract.py",
+      "success": true,
+      "seconds": 34.37,
+      "llm_calls": 2,
+      "tokens_in": 687,
+      "tokens_out": 251,
+      "confirmation_id": "1795140293708",
+      "flight": "9696",
+      "price": "200.98",
+      "error": null,
+      "http_429_retries": 0,
+      "exit_code": 0,
+      "wall_seconds": 36.9,
+      "est_cost_usd": 0.00094
+    },
+    {
+      "name": "browseruse",
+      "tier": "2 AI-assisted",
+      "approach": "Browser Use agent",
+      "script": "demos/c_ai_assisted/browser_use_agent.py",
+      "success": false,
+      "seconds": 24.02,
+      "llm_calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "confirmation_id": null,
+      "flight": null,
+      "price": null,
+      "error": "ClientAuthenticationError: DefaultAzureCredential failed to retrieve a token from the included credentials.\nAttempted credentials:\n\tEnvironmentCredential: EnvironmentCredential authentication unavailable. Environment variables are not fully configured.\nVisit https://aka.ms/azsdk/python/identity/environmentcredential/troubleshoot to troubleshoot this issue.\n\tWorkloadIdentityCredential: WorkloadIdentityCredential authentication unavailable. The workload options are not fully configured. See the troubleshooting guide for more information: https://aka.ms/azsdk/python/identity/workloadidentitycredential/troubleshoot. Missing required arguments: 'tenant_id', 'client_id', 'token_file_path'.\n\tManagedIdentityCredential: ManagedIdentityCredential authentication unavailable, no response from the IMDS endpoint.\n\tSharedTokenCacheCredential: SharedTokenCacheCredential authentication unavailable. No accounts were found in the cache.\n\tVisualStudioCodeCredential: VisualStudioCodeCredential requires the 'azure-identity-broker' package to be installed. You must also ensure you have the Azure Resources extension installed and have signed in to Azure via Visual Studio Code.\n\tAzureCliCredential: Failed to invoke the Azure CLI\n\tAzurePowerShellCredential: Az.Account module >= 2.2.0 is not installed\n\tAzureDeveloperCliCredential: Azure Developer CLI could not be found. Please visit https://aka.ms/azure-dev for installation instructions and then,once installed, authenticate to your Azure account using 'azd auth login'.\n\tBrokerCredential: InteractiveBrowserBrokerCredential unavailable. The 'azure-identity-broker' package is required to use brokered authentication.\nTo mitigate this issue, please refer to the troubleshooting guidelines here at https://aka.ms/azsdk/python/identity/defaultazurecredential/troubleshoot.",
+      "http_429_retries": null,
+      "exit_code": 1,
+      "wall_seconds": 32.7,
+      "est_cost_usd": 0.0
+    },
+    {
+      "name": "demoB",
+      "tier": "3 Agentic tool",
+      "approach": "Foundry Browser Automation",
+      "script": "demos/b_foundry_browser_automation/browser_agent.py",
+      "success": true,
+      "seconds": 29.0,
+      "llm_calls": 13,
+      "tokens_in": 8804,
+      "tokens_out": 772,
+      "confirmation_id": "1795140371276",
+      "error": null,
+      "exit_code": 0,
+      "wall_seconds": 46.3,
+      "est_cost_usd": 0.00958
+    },
+    {
+      "name": "demoA",
+      "tier": "4 Computer Use",
+      "approach": "Foundry CUA (screenshots)",
+      "script": "demos/a_cua_foundry/cua_browser.py",
+      "success": false,
+      "error": "rc=1; unparsed output:   - fonts loaded",
+      "exit_code": 1,
+      "wall_seconds": 69.3,
+      "est_cost_usd": 0.0
+    }
+  ],
+  "table": [
+    "tier             approach                    ok   task s  wall s  LLM calls  tokens in  tokens out  est.$*  429s  conf. Id                      ",
+    "---------------  --------------------------  ---  ------  ------  ---------  ---------  ----------  ------  ----  ------------------------------",
+    "1 Deterministic  Playwright (selectors)      yes  18.1    19.6    0          0          0           0.0000  0     1795140254253                 ",
+    "2 AI-assisted    Playwright + LLM extract    yes  34.4    36.9    2          687        251         0.0009  0     1795140293708                 ",
+    "2 AI-assisted    Browser Use agent           NO   24.0    32.7    0          0          0           0.0000  -     ClientAuthenticationError: Def",
+    "3 Agentic tool   Foundry Browser Automation  yes  29.0    46.3    13         8,804      772         0.0096  -     1795140371276                 ",
+    "4 Computer Use   Foundry CUA (screenshots)   NO   -       69.3    -          0          0           0.0000  -     rc=1; unparsed output:   - fon"
+  ]
+}

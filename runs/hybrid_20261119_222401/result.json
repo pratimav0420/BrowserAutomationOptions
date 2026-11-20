@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "confirmation_id": "1795145057276",
+  "flight": "9696",
+  "airline": "Aer Lingus",
+  "price": "200.98",
+  "site_charged_amount": "555 USD",
+  "status": "PendingCapture",
+  "tier": 2,
+  "seconds": 18.17,
+  "llm_calls": 2,
+  "llm_seconds": 7.41,
+  "tokens_in": 687,
+  "tokens_out": 254,
+  "http_429_retries": 0
+}

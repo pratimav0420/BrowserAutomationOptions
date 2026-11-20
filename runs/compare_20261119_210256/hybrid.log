@@ -1,0 +1,19 @@
+Tier 2 hybrid (Playwright + LLM extract)  start: https://blazedemo.com   trace: C:\Users\prati\Documents\myrepos\browserautomation\runs\hybrid_20261119_210316
+Responses API on deployment 'gpt-5.4-mini' (Entra ID auth)
+-- step 1 (Playwright): searched Boston -> London
+-- step 2 (LLM extract): which flight is cheapest?
+   LLM[flights] 8.2s, tokens in/out 265/155
+       43  Virgin America     $472.56
+      234  United Airlines    $432.98
+     9696  Aer Lingus         $200.98
+       12  Virgin America     $765.32
+     4346  Lufthansa          $233.98
+   model says cheapest: 9696  (Flight 9696 has the lowest listed price at $200.98.)
+   DOM check: row price $200.98, min on page $200.98 -> VERIFIED
+-- step 3 (Playwright): filled passenger + payment form
+-- step 4 (LLM extract): read the confirmation
+   LLM[confirmation] 1.2s, tokens in/out 422/61
+
+== Done in 35.2s (9.4s in LLM), 2 LLM calls, tokens in/out 687/216 ==
+Confirmation Id: 1795140227274. Flight number: 9696 (Aer Lingus). Price: $200.98. (Site charged 555 USD.)
+RESULT_JSON: {"success": true, "confirmation_id": "1795140227274", "flight": "9696", "airline": "Aer Lingus", "price": "200.98", "site_charged_amount": "555 USD", "status": "PendingCapture", "tier": 2, "seconds": 35.18, "llm_calls": 2, "llm_seconds": 9.43, "tokens_in": 687, "tokens_out": 216, "http_429_retries": 0}

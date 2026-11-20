@@ -1,0 +1,5 @@
+{"ts": 1795136656.1163025, "kind": "action", "action": "click", "desc": "click left @ (640,300)", "url": "https://blazedemo.com/"}
+{"ts": 1795136656.5865154, "kind": "action", "action": "screenshot", "desc": "screenshot", "url": "https://blazedemo.com/"}
+{"ts": 1795136657.0687897, "kind": "action", "action": "scroll", "desc": "scroll (0,300) @ (640,400)", "url": "https://blazedemo.com/"}
+{"ts": 1795136657.538196, "kind": "action", "action": "keypress", "desc": "keypress Control+Home", "url": "https://blazedemo.com/"}
+{"ts": 1795136659.9942098, "kind": "action", "action": "wait", "desc": "wait 2s", "url": "https://blazedemo.com/"}

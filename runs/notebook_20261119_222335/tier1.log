@@ -1,0 +1,18 @@
+Tier 1 (deterministic Playwright)  start: https://blazedemo.com   trace: .\runs\tier1_20261119_222346
+(node:52832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+-- step 1: search_form  https://blazedemo.com/
+       43  Virgin America     $472.56
+      234  United Airlines    $432.98
+     9696  Aer Lingus         $200.98
+       12  Virgin America     $765.32
+     4346  Lufthansa          $233.98
+   cheapest: flight 9696 (Aer Lingus) $200.98
+-- step 2: flights_listed  https://blazedemo.com/reserve.php
+-- step 3: purchase_form_filled  https://blazedemo.com/purchase.php
+-- step 4: confirmation  https://blazedemo.com/confirmation.php
+
+== Done in 14.6s, 0 LLM calls, tokens in/out 0/0 ==
+Confirmation Id: 1795145040588. Flight number: 9696 (Aer Lingus). Price: $200.98.
+Note: BlazeDemo ignores the chosen flight - its purchase page shows flight UA954 (total 914.76) and the confirmation charges 555 USD. We report the flight we chose.
+RESULT_JSON: {"success": true, "confirmation_id": "1795145040588", "flight": "9696", "airline": "Aer Lingus", "price": "200.98", "site_purchase_page_flight": "UA954", "site_purchase_page_total": "914.76", "site_charged_amount": "555 USD", "status": "PendingCapture", "tier": 1, "seconds": 14.59, "llm_calls": 0, "tokens_in": 0, "tokens_out": 0, "http_429_retries": 0}
